@@ -1,0 +1,47 @@
+import { w, lesson } from '../../helpers.js';
+
+export default [
+  lesson('arriving', 'Arriving at the airport', 'Core words for flights, tickets and documents.', 1, [
+    w('аэропо́рт', 'airport', 'n.m', 'Как доехать до аэропорта?', 'How do I get to the airport?'),
+    w('самолёт', 'plane', 'n.m', 'Наш самолёт задерживается.', 'Our plane is delayed.', { note: 'The letter ё is always stressed.' }),
+    w('рейс', 'flight', 'n.m', 'Мой рейс в десять часов.', 'My flight is at ten o’clock.'),
+    w('биле́т', 'ticket', 'n.m', 'Вот мой билет.', 'Here is my ticket.'),
+    w('па́спорт', 'passport', 'n.m', 'Ваш паспорт, пожалуйста.', 'Your passport, please.'),
+    w('ви́за', 'visa', 'n.f', 'Мне нужна виза?', 'Do I need a visa?'),
+    w('бага́ж', 'luggage, baggage', 'n.m', 'Где можно получить багаж?', 'Where can I collect my luggage?'),
+    w('чемода́н', 'suitcase', 'n.m', 'Это мой чемодан.', 'This is my suitcase.'),
+    w('су́мка', 'bag', 'n.f', 'Моя сумка очень тяжёлая.', 'My bag is very heavy.'),
+  ]),
+  lesson('boarding', 'Check-in and boarding', 'Getting through check-in and finding your seat.', 1, [
+    w('регистра́ция', 'check-in (for a flight)', 'n.f', 'Где регистрация на рейс в Москву?', 'Where is check-in for the Moscow flight?', { note: 'Also means “registration” in general.' }),
+    w('ручна́я кладь', 'carry-on luggage', 'phrase', 'У меня только ручная кладь.', 'I only have carry-on luggage.'),
+    w('поса́дка', 'boarding', 'n.f', 'Посадка начинается через двадцать минут.', 'Boarding starts in twenty minutes.'),
+    w('поса́дочный тало́н', 'boarding pass', 'phrase', 'Покажите, пожалуйста, посадочный талон.', 'Please show your boarding pass.'),
+    w('вы́ход', 'exit; gate (at an airport)', 'n.m', 'Выход на посадку номер пять.', 'Boarding gate number five.', { note: 'At airports the gate is «выход на посадку», literally “exit to boarding”.' }),
+    w('вход', 'entrance', 'n.m', 'Где вход в терминал?', 'Where is the entrance to the terminal?'),
+    w('ме́сто', 'seat; place', 'n.n', 'Это моё место.', 'This is my seat.'),
+    w('окно́', 'window', 'n.n', 'Можно место у окна?', 'Can I have a window seat?', { literal: 'Is a seat by the window possible?' }),
+    w('прохо́д', 'aisle; passage', 'n.m', 'Я хочу место у прохода.', 'I’d like an aisle seat.', { literal: 'I want a seat by the aisle.' }),
+  ]),
+  lesson('departures', 'Departures and arrivals', 'Understand announcements, delays and connections.', 2, [
+    w('прилёт', 'arrival (of a flight)', 'n.m', 'Зал прилёта там.', 'The arrivals hall is over there.'),
+    w('вы́лет', 'departure (of a flight)', 'n.m', 'Вылет в семь утра.', 'Departure is at seven in the morning.'),
+    w('заде́ржка', 'delay', 'n.f', 'Задержка рейса — два часа.', 'The flight is delayed by two hours.', { literal: 'The delay of the flight is two hours.' }),
+    w('отменён', 'cancelled', 'part', 'Наш рейс отменён.', 'Our flight is cancelled.', { note: 'Short participle that agrees with the noun: отменён (m), отменена́ (f), отменено́ (n), отменены́ (pl).' }),
+    w('переса́дка', 'connection, transfer (change of flight or train)', 'n.f', 'У меня пересадка в Стамбуле.', 'I have a connection in Istanbul.'),
+    w('информа́ция', 'information; information desk', 'n.f', 'Спросите на стойке информации.', 'Ask at the information desk.'),
+    w('реме́нь безопа́сности', 'seat belt', 'phrase', 'Пристегните ремень безопасности.', 'Fasten your seat belt.', { literal: 'belt of safety' }),
+    w('Я лечу́ в…', 'I’m flying to…', 'phrase', 'Я лечу в Санкт-Петербург.', 'I’m flying to Saint Petersburg.', { verb: 'лететь', note: 'Use в + accusative for the destination.' }),
+  ]),
+  lesson('border', 'Border and customs', 'Passport control, customs and a few travel courtesies.', 2, [
+    w('тамо́жня', 'customs', 'n.f', 'Мы прошли таможню.', 'We went through customs.'),
+    w('па́спортный контро́ль', 'passport control', 'phrase', 'Сначала паспортный контроль, потом таможня.', 'First passport control, then customs.'),
+    w('грани́ца', 'border', 'n.f', 'Мы пересекли границу.', 'We crossed the border.', { note: '«За грани́цей» means “abroad”.' }),
+    w('страна́', 'country', 'n.f', 'Из какой вы страны?', 'Which country are you from?'),
+    w('тури́ст', 'tourist (male or general)', 'n.m', 'Я турист.', 'I am a tourist.', { note: 'Female form: тури́стка.' }),
+    w('путеше́ствие', 'journey, trip', 'n.n', 'Как прошло путешествие?', 'How was the trip?', { literal: 'How did the journey go?' }),
+    w('обме́н валю́ты', 'currency exchange', 'phrase', 'Где здесь обмен валюты?', 'Where is the currency exchange here?'),
+    w('Мой бага́ж потеря́лся', 'My luggage has been lost', 'phrase', 'Извините, мой багаж потерялся. Что мне делать?', 'Excuse me, my luggage has been lost. What should I do?', { literal: 'My luggage got lost.' }),
+    w('Счастли́вого пути́!', 'Have a good trip!', 'phrase', 'Спасибо за всё! — Счастливого пути!', 'Thanks for everything! — Have a good trip!', { literal: '(I wish you) a happy journey!' }),
+  ]),
+];
