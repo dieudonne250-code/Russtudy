@@ -1,5 +1,5 @@
 import { Outlet, useLocation } from 'react-router-dom';
-import { useEffect } from 'react';
+import { Suspense, useEffect } from 'react';
 import Sidebar from './Sidebar.jsx';
 import MobileNav from './MobileNav.jsx';
 import ErrorBoundary from '../ui/ErrorBoundary.jsx';
@@ -18,7 +18,9 @@ export default function AppLayout() {
         <div className="page">
           {saveError && <div style={{ marginBottom: 16 }}><Notice tone="warn">Progress could not be saved: browser storage is unavailable or full (private browsing can cause this).</Notice></div>}
           <ErrorBoundary key={pathname}>
-            <Outlet />
+            <Suspense fallback={<p className="muted" role="status">Loading…</p>}>
+              <Outlet />
+            </Suspense>
           </ErrorBoundary>
         </div>
       </main>

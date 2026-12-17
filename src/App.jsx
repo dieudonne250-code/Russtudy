@@ -1,23 +1,26 @@
+import { lazy } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import { ProgressProvider } from './context/ProgressContext.jsx';
 import AppLayout from './components/layout/AppLayout.jsx';
-import Dashboard from './pages/Dashboard.jsx';
-import Learn from './pages/Learn.jsx';
-import Lesson from './pages/Lesson.jsx';
-import Vocabulary from './pages/Vocabulary.jsx';
-import Conversations from './pages/Conversations.jsx';
-import Conversation from './pages/Conversation.jsx';
-import Listening from './pages/Listening.jsx';
-import Progress from './pages/Progress.jsx';
-import Settings from './pages/Settings.jsx';
-import Session from './pages/Session.jsx';
-import NotFound from './pages/NotFound.jsx';
-import Alphabet from './pages/Alphabet.jsx';
-import Grammar from './pages/Grammar.jsx';
-import GrammarLesson from './pages/GrammarLesson.jsx';
-import Verbs from './pages/Verbs.jsx';
-import Reading from './pages/Reading.jsx';
-import ReadingPassage from './pages/ReadingPassage.jsx';
+
+// Each page is downloaded only when it is first opened, keeping the initial load small on mobile data.
+const Dashboard = lazy(() => import('./pages/Dashboard.jsx'));
+const Learn = lazy(() => import('./pages/Learn.jsx'));
+const Lesson = lazy(() => import('./pages/Lesson.jsx'));
+const Vocabulary = lazy(() => import('./pages/Vocabulary.jsx'));
+const Conversations = lazy(() => import('./pages/Conversations.jsx'));
+const Conversation = lazy(() => import('./pages/Conversation.jsx'));
+const Listening = lazy(() => import('./pages/Listening.jsx'));
+const Progress = lazy(() => import('./pages/Progress.jsx'));
+const Settings = lazy(() => import('./pages/Settings.jsx'));
+const Session = lazy(() => import('./pages/Session.jsx'));
+const NotFound = lazy(() => import('./pages/NotFound.jsx'));
+const Alphabet = lazy(() => import('./pages/Alphabet.jsx'));
+const Grammar = lazy(() => import('./pages/Grammar.jsx'));
+const GrammarLesson = lazy(() => import('./pages/GrammarLesson.jsx'));
+const Verbs = lazy(() => import('./pages/Verbs.jsx'));
+const Reading = lazy(() => import('./pages/Reading.jsx'));
+const ReadingPassage = lazy(() => import('./pages/ReadingPassage.jsx'));
 
 export default function App() {
   return (
